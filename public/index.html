@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AI Certificate Extraction & Automation System">
+    <title>AI Certificate Extractor | Major Project</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="background-orbs">
+        <div class="orb orb-1"></div>
+        <div class="orb orb-2"></div>
+        <div class="orb orb-3"></div>
+        <div class="orb orb-4"></div>
+    </div>
+
+
+    <!-- MAIN APP WRAPPER -->
+    <div id="app-content">
+        <nav class="navbar glass-nav">
+            <div class="nav-brand">
+                <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none"
+                    stroke="url(#gradient-stroke)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <defs>
+                        <linearGradient id="gradient-stroke" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#a5b4fc" />
+                            <stop offset="50%" stop-color="#ec4899" />
+                            <stop offset="100%" stop-color="#8b5cf6" />
+                        </linearGradient>
+                    </defs>
+                    <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+                </svg>
+                <span class="brand-text">Certi<span class="highlight">AI</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="nav-item active" data-target="home">Home</a></li>
+                <li><a href="#extractor" class="nav-item" data-target="extractor">App</a></li>
+                <li><a href="#history" class="nav-item" data-target="history">All Records</a></li>
+                <li><a href="#reports" class="nav-item" data-target="reports">Achievements</a></li>
+                <li><a href="#analytics" class="nav-item" data-target="analytics">Learner Analytics</a></li>
+                <li><a href="#about" class="nav-item" data-target="about">About</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                    stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </div>
+        </nav>
+
+        <main class="content-wrapper">
+
+            <!-- PAGE 1: HOME -->
+            <section id="home" class="page-section active">
+                <div class="hero-container">
+                    <div class="hero-content">
+                        <span class="badge">Next Generation OCR</span>
+                        <h1 class="gradient-text hero-title">Transform Certificates into Data. instantly.</h1>
+                        <p class="hero-subtitle">Upload any certificate image or provide a Google Drive link, and let
+                            our advanced AI extract structured information into Excel. Powered by Google Gemini.</p>
+                        <div class="hero-actions">
+                            <button class="btn-primary cta-btn" data-target="extractor">
+                                Get Started
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                    <polyline points="12 5 19 12 12 19"></polyline>
+                                </svg>
+                            </button>
+                            <button class="btn-outline cta-btn" data-target="about">
+                                Learn More
+                            </button>
+                        </div>
+                    </div>
+                    <div class="hero-visual">
+                        <div class="mockup-card glassmorphism">
+                            <div class="mockup-header">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <div class="mockup-body">
+                                <div class="mockup-line w-80"></div>
+                                <div class="mockup-line w-60"></div>
+                                <div class="mockup-image">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                        fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                        <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                        <polyline points="21 15 16 10 5 21"></polyline>
+                                    </svg>
+                                </div>
+                                <div class="mockup-stats">
+                                    <div class="stat-box">Name: Jane Doe</div>
+                                    <div class="stat-box">Event: Hackathon</div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAGE 2: EXTRACTOR -->
+            <section id="extractor" class="page-section">
+                <div class="section-container wide">
+                    <div class="section-header text-center">
+                        <h2 class="gradient-text">Extraction Engine</h2>
+                        <p>Upload your file to begin the automated extraction process.</p>
+                    </div>
+
+                    <div style="max-width: 800px; margin: 0 auto;">
+                        <div class="card glassmorphism form-container">
+                            <form id="extraction-form">
+
+                                <div class="form-group">
+                                    <label for="imageUpload">Upload Certificate Image</label>
+                                    <div class="file-upload-wrapper">
+                                        <input type="file" id="imageUpload" name="image"
+                                            accept="image/png, image/jpeg" />
+                                        <div class="file-upload-placeholder">
+                                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28"
+                                                viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                                stroke-linecap="round" stroke-linejoin="round">
+                                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                                <polyline points="17 8 12 3 7 8"></polyline>
+                                                <line x1="12" y1="3" x2="12" y2="15"></line>
+                                            </svg>
+                                            <span id="file-chosen-text">Drag & drop or click to browse</span>
+                                            <span class="file-hint">Supports JPG, PNG (Max 5MB)</span>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="divider">
+                                    <span>OR PROVIDE LINK</span>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="driveLink">Google Drive Image URL</label>
+                                    <div class="input-with-icon">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round" class="input-icon">
+                                            <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71">
+                                            </path>
+                                            <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71">
+                                            </path>
+                                        </svg>
+                                        <input type="url" id="driveLink" name="driveLink"
+                                            placeholder="https://drive.google.com/file/d/..." />
+                                    </div>
+                                </div>
+
+                                <button type="submit" id="submit-btn" class="btn-primary btn-glow">
+                                    <span class="btn-text">Extract Data Now</span>
+                                    <span class="loader" style="display: none;"></span>
+                                </button>
+                            </form>
+                            <div id="status-message" class="status-message hidden"></div>
+                        </div>
+                    </div>
+
+                    <div id="latest-result-section" class="card glassmorphism hidden" style="margin-top: 2rem;">
+                        <h3 style="margin-bottom: 1rem; color: var(--text-primary);">Latest Extraction</h3>
+                        <div class="table-responsive">
+                            <table id="latest-result-table">
+                                <thead>
+                                    <tr>
+                                        <th>Name</th>
+                                        <th>Activity / Event</th>
+                                        <th>Organized By</th>
+                                        <th>Domain</th>
+                                        <th>Start Date</th>
+                                        <th>End Date</th>
+                                        <th>Venue</th>
+                                        <th>Level</th>
+                                        <th>Achievement</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <!-- Latest result dynamically injected here -->
+                                </tbody>
+                            </table>
+                        </div>
+                        <div id="latest-raw-text-container" style="margin-top: 1.5rem;"></div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAGE 3: HISTORY / ALL RECORDS -->
+            <section id="history" class="page-section">
+                <div class="section-container wide">
+                    <div class="section-header flex-header">
+                        <div>
+                            <h2 class="gradient-text">Extracted Records</h2>
+                            <p>View and manage all your processed certificate data.</p>
+                        </div>
+                        <div class="action-buttons">
+                            <a href="/api/download-excel" id="download-excel-btn" class="btn-secondary" download>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="12" y1="18" x2="12" y2="12"></line>
+                                    <line x1="9" y1="15" x2="15" y2="15"></line>
+                                </svg>
+                                Export to Excel
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="card glassmorphism">
+                        <div id="empty-state" class="empty-state">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                <line x1="3" y1="9" x2="21" y2="9"></line>
+                                <line x1="9" y1="21" x2="9" y2="9"></line>
+                            </svg>
+                            <h3>No Records Found</h3>
+                            <p>You haven't extracted any certificates yet during this session.</p>
+                            <button class="btn-outline cta-btn mt-4" data-target="extractor">Go to Extractor</button>
+                        </div>
+
+                        <div id="results-content" class="hidden">
+                            <div class="table-responsive">
+                                <table id="results-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Name</th>
+                                            <th>Event Type</th>
+                                            <th>Organized By</th>
+                                            <th>Domain</th>
+                                            <th>Start Date</th>
+                                            <th>End Date</th>
+                                            <th>Venue</th>
+                                            <th>Level</th>
+                                            <th>Drive</th>
+                                            <th>Achievement</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- Results dynamically injected here -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAGE 4: REPORTS / TOP PERFORMERS -->
+            <section id="reports" class="page-section">
+                <div class="section-container wide">
+                    <div class="section-header flex-header">
+                        <div>
+                            <h2 class="gradient-text">Merit & Achievement Records</h2>
+                            <p>Automatically filtered list of students who ranked well, won, or achieved excellence.</p>
+                        </div>
+                        <div class="action-buttons">
+                            <button class="btn-primary" id="export-top-performers-btn">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" style="margin-right:8px;">
+                                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                    <polyline points="14 2 14 8 20 8"></polyline>
+                                    <line x1="12" y1="18" x2="12" y2="12"></line>
+                                    <line x1="9" y1="15" x2="15" y2="15"></line>
+                                </svg>
+                                Download Formatted Excel
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card glassmorphism">
+                        <div id="reports-empty-state" class="empty-state">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24"
+                                fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="1.5" stroke-linecap="round"
+                                stroke-linejoin="round">
+                                <circle cx="12" cy="8" r="7"></circle>
+                                <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                            </svg>
+                            <h3>No Top Performers Yet</h3>
+                            <p>Upload certificates with merit, winner, or high-rank achievements for them to appear
+                                here.</p>
+                        </div>
+
+                        <div id="reports-content" class="hidden">
+                            <div class="table-responsive">
+                                <table id="reports-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Student Name</th>
+                                            <th>Achievement</th>
+                                            <th>Domain</th>
+                                            <th>Event Type</th>
+                                            <th>Organized By</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <!-- Top performer results dynamically injected here -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAGE 5: LEARNER ANALYTICS (MANAGEMENT) -->
+            <section id="analytics" class="page-section">
+                <div class="section-container wide">
+                    <div class="section-header text-center">
+                        <h2 class="gradient-text">Learner Analytics Dashboard</h2>
+                        <p>Search for a student to evaluate their complete credential timeline and skill profile.</p>
+                    </div>
+
+                    <div class="search-container glassmorphism"
+                        style="max-width: 600px; margin: 0 auto 3rem auto; padding: 2rem;">
+                        <div class="form-group">
+                            <label for="student-search">Search Student Name</label>
+                            <div class="input-with-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round" class="input-icon">
+                                    <circle cx="11" cy="11" r="8"></circle>
+                                    <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                                </svg>
+                                <input type="text" id="student-search" placeholder="Type student name (e.g., Umesh)..."
+                                    autocomplete="off" />
+                            </div>
+                        </div>
+                        <div id="search-suggestions" class="suggestions-dropdown hidden"></div>
+                    </div>
+
+                    <div id="analytics-content" class="hidden">
+                        <div class="profile-header card glassmorphism" style="margin-bottom: 2rem;">
+                            <div class="profile-info">
+                                <div class="profile-avatar">
+                                    <span id="profile-initials">UN</span>
+                                </div>
+                                <div>
+                                    <h2 id="profile-name" class="gradient-text" style="font-size: 2.5rem; margin: 0;">
+                                        Student Name</h2>
+                                    <p id="profile-stats" style="color: var(--text-secondary);">Total Credentials: 0 |
+                                        Dominant Domain: N/A</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="analytics-grid">
+                            <div class="card glassmorphism">
+                                <h3 style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="var(--primary-color)" stroke-width="2"
+                                        stroke-linecap="round" stroke-linejoin="round">
+                                        <polyline points="22 12 18 12 15 21 9 3 6 12 2 12"></polyline>
+                                    </svg>
+                                    Credential Timeline
+                                </h3>
+                                <div id="timeline-container" class="timeline">
+                                    <!-- Timeline items injected here -->
+                                </div>
+                            </div>
+
+                            <div class="card glassmorphism">
+                                <h3 style="margin-bottom: 1.5rem; display: flex; align-items: center; gap: 10px;">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                        fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path
+                                            d="M12 20.94c1.88-1.55 3.77-3.08 5.1-5.1 1.2-1.82 1.6-3.97 1.14-6.05-.46-2.09-1.32-4.02-2.54-5.77-1.22-1.75-2.71-3.32-4.45-4.64a.75.75 0 0 0-.9 0c-1.74 1.32-3.23 2.89-4.45 4.64a13.3 13.3 0 0 0-2.54 5.77c-.46 2.08-.06 4.23 1.14 6.05 1.33 2.02 3.22 3.55 5.1 5.1a.75.75 0 0 0 .9 0z" />
+                                    </svg>
+                                    Evaluation Summary
+                                </h3>
+                                <div id="skills-summary">
+                                    <!-- Skill badges and breakdown -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div id="analytics-empty" class="empty-state">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" fill="none"
+                            stroke="rgba(255,255,255,0.2)" stroke-width="1.5" stroke-linecap="round"
+                            stroke-linejoin="round">
+                            <circle cx="11" cy="11" r="8"></circle>
+                            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                        </svg>
+                        <h3>Search to Start</h3>
+                        <p>Enter a student's name above to see their digital credentials management view.</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- PAGE 6: ABOUT -->
+            <section id="about" class="page-section">
+                <div class="section-container">
+                    <div class="section-header text-center">
+                        <h2 class="gradient-text">About The Project</h2>
+                        <p>Major Project Implementation combining AI and Web Technologies.</p>
+                    </div>
+
+                    <div class="about-grid">
+                        <div class="card glassmorphism hover-lift">
+                            <div class="about-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="none" stroke="#6366f1" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <path d="M12 2v20"></path>
+                                    <path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"></path>
+                                </svg>
+                            </div>
+                            <h3>The Problem</h3>
+                            <p>Manually entering information from hundreds of certificates into a spreadsheet is
+                                tedious, time-consuming, and prone to human error. Institutions need a better way to
+                                archive achievements.</p>
+                        </div>
+
+                        <div class="card glassmorphism hover-lift">
+                            <div class="about-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="none" stroke="#ec4899" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <circle cx="12" cy="12" r="10"></circle>
+                                    <path d="M12 16v-4"></path>
+                                    <path d="M12 8h.01"></path>
+                                </svg>
+                            </div>
+                            <h3>Our Solution</h3>
+                            <p>We built CertiAI, an intelligent web application that uses Google's latest Gemini AI
+                                models to analyze images, understand context, and accurately map certificate visual data
+                                into structured Excel formats instantly.</p>
+                        </div>
+
+                        <div class="card glassmorphism hover-lift">
+                            <div class="about-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24"
+                                    fill="none" stroke="#10b981" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round">
+                                    <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                    <polyline points="2 17 12 22 22 17"></polyline>
+                                    <polyline points="2 12 12 17 22 12"></polyline>
+                                </svg>
+                            </div>
+                            <h3>Tech Stack</h3>
+                            <ul class="tech-list">
+                                <li><strong>Frontend:</strong> HTML5, CSS3 Glassmorphism, Vanilla JS</li>
+                                <li><strong>Backend:</strong> Node.js, Express</li>
+                                <li><strong>AI Engine:</strong> Google Gemini 2.5 Flash API</li>
+                                <li><strong>Data Handling:</strong> Multer, ExcelJS</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 AI Certificate Extractor. Major Project.</p>
+        </footer>
+
+        <!-- End App Content -->
+    </div>
+
+    <!-- ExcelJS library for frontend Excel generation -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.3.0/exceljs.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
